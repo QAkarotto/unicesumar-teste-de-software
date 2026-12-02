@@ -1,0 +1,17 @@
+{
+  "name": "atividade-04-playwright-e2e-serverest",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Testes E2E com Playwright no ServeRest Front",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
